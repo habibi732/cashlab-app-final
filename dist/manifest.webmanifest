@@ -1,0 +1,1 @@
+{"name":"CashLab","short_name":"CashLab","description":"CashLab — Fake CashApp Demo","start_url":"/","display":"standalone","background_color":"#000000","theme_color":"#00d54a","lang":"en","scope":"/","icons":[{"src":"/CashApp.png","sizes":"192x192","type":"image/png"},{"src":"/CashApp2.png","sizes":"512x512","type":"image/png"}]}

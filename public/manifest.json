@@ -1,0 +1,20 @@
+{
+  "name": "CashLab",
+  "short_name": "CashLab",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#00ff71",
+  "icons": [
+    {
+      "src": "/CashApp.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/CashApp2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
